@@ -18,6 +18,11 @@ the app are **fake demo data**.
 
 The app shows a "waking up the server" message because the free server sleeps when nobody uses it.
 
+## Try it
+- Download the Android APK: [EAS build](https://expo.dev/accounts/aleenahmned2939/projects/visa-accounts-demo/builds/690a9f4a-f3d1-4f58-9b87-229ef5b43261)
+- Demo login: owner@visademo.com / Visa@2026 
+
+  
 ## Screenshots
 
 | Login | Dashboard | Clients |
@@ -86,6 +91,5 @@ npx expo start
 Set your server address in `app/src/config.js`. Build an APK with `eas build -p android --profile preview`.
 
 ## Team
-
-- _Your name and GitHub link_
-- _Partner name and GitHub link_
+- Bisma Syed, [@bismasyed-s](https://github.com/bismasyed-s)
+- Aleena Ahmed, [@alinaahmed2939](https://github.com/alinaahmed2939)
