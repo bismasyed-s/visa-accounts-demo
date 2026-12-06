@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Visa Accounts",
+    "slug": "visa-accounts-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#0B1F4B",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1F4B"
+    },
+    "android": {
+      "package": "com.visaaccounts.demo",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F4B",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    }
+  }
+}
